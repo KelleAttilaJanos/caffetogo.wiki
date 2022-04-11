@@ -1,4 +1,5 @@
 A CaffeToGo project adatbázisa.
+
 Az adatbázis bak-fájlja a következő linken érhető el:
 https://drive.google.com/file/d/1thqzrzAId1WQ6zc7vRVnamjUtQ3Zwk-p/view?usp=sharing
 Az adatbázis felépítése a következőképpen néz ki:
